@@ -1,8 +1,8 @@
 ---
-title: "Probing Native-Language Signals in Learner English Representations"
+title: "Characterizing Native-Language Variation in Learner English Representations"
 collection: publications
 category: nlp
-permalink: /publication/2026-probing-l1-signals
+permalink: /publication/characterizing-native-variation
 date: 2027-03-09
 venue: 'Findings of the Association for Computational Linguistics: EACL 2027 (Acceptance rate 24.6%)'
 authors: "Haein Jeon"
